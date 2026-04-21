@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Study Wave Player</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="player">
+      <div class="controls" aria-label="Playback controls">
+        <button id="playButton" class="icon-button" aria-label="Play" title="Play">
+          <span aria-hidden="true">▶</span>
+        </button>
+        <button id="nextButton" class="icon-button" aria-label="Next track" title="Next track">
+          <span aria-hidden="true">⏭</span>
+        </button>
+      </div>
+
+      <div class="disk-wrap">
+        <div class="disk" id="disk">
+          <svg class="disk-text" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <path id="diskTextPath" d="M 50,50 m -41,0 a 41,41 0 1,1 82,0 a 41,41 0 1,1 -82,0" />
+            </defs>
+            <text>
+              <textPath href="#diskTextPath" startOffset="50%">
+                • Wish you a pleasant day •
+              </textPath>
+            </text>
+          </svg>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
