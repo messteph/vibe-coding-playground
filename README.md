@@ -1,6 +1,4 @@
-# Starbucks Music Shareable Web App
-
-This app plays from official public Starbucks Spotify playlists and keeps a bundled fallback audio list.
+# Music Shareable Web
 
 The local fallback tracks in `assets/music` are royalty-free Incompetech recordings by Kevin MacLeod selected for a peaceful, cozy study-room vibe.
 
